@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo Tycoon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🌾 AgroFuturo Tycoon</h1>
+            <p>Transforme sua fazenda tradicional em um polo agroforte e sustentável!</p>
+        </header>
+
+        <section class="dashboard">
+            <div class="stat-card">
+                <h3>Ano</h3>
+                <p id="ano">1</p>
+            </div>
+            <div class="stat-card">
+                <h3>💰 Créditos Verdes</h3>
+                <p id="moeda">R$ 100</p>
+            </div>
+            <div class="stat-card">
+                <h3>🌱 Sustentabilidade</h3>
+                <p id="sustentabilidade">50%</p>
+            </div>
+            <div class="stat-card">
+                <h3>🚜 Produtividade</h3>
+                <p id="produtividade">50%</p>
+            </div>
+        </section>
+
+        <section class="actions">
+            <h2>Ações Estratégicas</h2>
+            <div class="button-grid">
+                <button onclick="jogarTurno('drones')">
+                    <strong>IA & Drones de Precisão</strong><br>
+                    Custo: R$ 30 | +15 Sust. | +10 Prod.
+                </button>
+                <button onclick="jogarTurno('monocultura')">
+                    <strong>Monocultura Intensiva</strong><br>
+                    Ganho: R$ 40 | -20 Sust. | +20 Prod.
+                </button>
+                <button onclick="jogarTurno('reflorestar')">
+                    <strong>Reflorestar e Proteger</strong><br>
+                    Custo: R$ 20 | +30 Sust. | 0 Prod.
+                </button>
+                <button onclick="jogarTurno('bioinsumos')">
+                    <strong>Implementar Bioinsumos</strong><br>
+                    Custo: R$ 25 | +20 Sust. | +15 Prod.
+                </button>
+            </div>
+        </section>
+
+        <section class="news-ticker">
+            <h2>Relatório do Painel Climático / Mercado</h2>
+            <p id="evento">Clique em uma ação para iniciar o ano e ver as consequências climáticas.</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
